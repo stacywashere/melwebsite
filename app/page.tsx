@@ -250,7 +250,7 @@ export default function Home() {
         </nav>
       </section>
 
-      <a className="credit" href="https://stacy.rest" target="_blank" rel="noreferrer">
+      <a className="credit" href="https://stacy.rip" target="_blank" rel="noreferrer">
         stacy
       </a>
     </main>
