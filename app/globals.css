@@ -1,8 +1,10 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: "Trough";
-  src: url("/TROUG___.TTF") format("truetype");
+  font-family: "Eyes See Souls";
+  src: url("/eyes-see-souls.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
   font-display: swap;
 }
 
@@ -353,7 +355,7 @@ main {
   bottom: 17px;
   z-index: 4;
   color: #ffffff;
-  font-family: "Trough", serif;
+  font-family: "Eyes See Souls", sans-serif;
   font-size: 22px;
   line-height: 1;
   letter-spacing: 0;
