@@ -57,14 +57,14 @@ main {
   position: relative;
   z-index: 0;
   overflow: hidden;
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   min-height: 190px;
-  padding: 42px 48px;
-  background: rgba(5, 5, 6, 0.88);
+  padding: 32px 48px;
+  background: #000;
   border: 0;
   border-radius: 0;
-  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.82);
-  backdrop-filter: blur(5px);
 }
 
 .cobweb {
@@ -86,21 +86,22 @@ main {
   z-index: 1;
   display: flex;
   align-items: center;
-  gap: 17px;
+  justify-content: center;
+  gap: 20px;
 }
 
 .avatar-wrap {
   position: relative;
   z-index: 1;
-  flex: 0 0 76px;
-  width: 76px;
-  height: 76px;
+  flex: 0 0 88px;
+  width: 88px;
+  height: 88px;
 }
 
 .avatar {
   display: block;
-  width: 76px;
-  height: 76px;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   border-radius: 50%;
   border: 1px solid #4a4c51;
@@ -132,7 +133,7 @@ main {
 .user-details h1 {
   margin: 0;
   overflow: hidden;
-  font-size: 25px;
+  font-size: 28px;
   line-height: 1.1;
   font-weight: 700;
   text-overflow: ellipsis;
@@ -142,7 +143,7 @@ main {
 .user-details p {
   margin: 4px 0 9px;
   color: #b5bac1;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .presence {
@@ -150,7 +151,7 @@ main {
   align-items: center;
   gap: 6px;
   color: #b5bac1;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .presence-dot {
@@ -382,12 +383,12 @@ main {
   }
 
   .discord-profile {
-    min-height: 132px;
-    padding: 25px 26px;
+    min-height: 156px;
+    padding: 28px 20px;
   }
 
   .profile-main {
-    gap: 14px;
+    gap: 16px;
   }
 
   .cobweb {
@@ -395,14 +396,14 @@ main {
     opacity: 0.15;
   }
 
-  .avatar-wrap,
-  .avatar {
-    width: 66px;
-    height: 66px;
+  .avatar-wrap {
+    width: 76px;
+    height: 76px;
   }
 
-  .avatar-wrap { flex-basis: 66px; }
-  .user-details h1 { font-size: 22px; }
+  .avatar-wrap { flex-basis: 76px; }
+  .user-details h1 { font-size: 24px; }
+  .user-details p { font-size: 15px; }
 
   .credit {
     left: 14px;
